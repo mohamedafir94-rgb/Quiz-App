@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      window.tailwind = {
+        config: {
+          theme: {
+            extend: {
+              colors: {
+                primary: "#4f46e5",
+                accent: "#06b6d4",
+                heading: "#0b1220",
+                muted: "#6b7280",
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <div class="page-bg" aria-hidden="true"></div>
+    <div class="quiz">
+      <h1>Quiz</h1>
+      <h3 id="progress"></h3>
+      <h3 id="timer"></h3>
+      <h2 id="question"></h2>
+      <button id="A" onclick="checkAnswer('A')"></button>
+      <button id="B" onclick="checkAnswer('B')"></button>
+      <button id="C" onclick="checkAnswer('C')"></button>
+      <button id="D" onclick="checkAnswer('D')"></button>
+      <p id="message"></p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
